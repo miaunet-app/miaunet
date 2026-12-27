@@ -1,0 +1,11 @@
+{
+ "version": "2.7",
+ "novedades": "Desde ahora se actualiza solo al cerrarlo.",
+ "lista": [
+  "Se actualiza solo: lo nuevo se instala cuando cierras MiauNet",
+  "No hace falta ninguna cuenta para actualizar",
+  "Actualización más segura: si se corta a medias, la versión de antes sigue funcionando"
+ ],
+ "tamano": 101452186,
+ "sha256": "2b1a7f706cde693fa89df6c5c821bfd9b7d165e6da0a93e49520fecafa29a126"
+}
