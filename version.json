@@ -1,9 +1,10 @@
 {
- "version": "3.6",
- "novedades": "Phoenix gasta menos con videos y webs pesadas.",
+ "version": "3.7",
+ "novedades": "Ajustes en grupos y más anchos.",
  "lista": [
-  "Phoenix gasta menos con videos y con webs pesadas"
+  "Ajustes con otro orden: lo de MiauNet arriba y todo en grupos",
+  "Páginas de Ajustes más anchas y un índice para saltar entre tarjetas"
  ],
- "tamano": 101502776,
- "sha256": "c14e47c48420889e097dc31b4edceaeacd8eb6bb0c14d309ec9c3e22d2fc1297"
+ "tamano": 101476125,
+ "sha256": "ab18e3b9e42428f63c6a756c3ed9e741c18e71a3f01d2695bfdff8ad4992a1b4"
 }
