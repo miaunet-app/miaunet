@@ -1,10 +1,11 @@
 {
- "version": "2.9",
- "novedades": "Página Rendimiento y DNS seguro con un clic.",
+ "version": "3.0",
+ "novedades": "YouTube en alta calidad, y brillo y color para los videos.",
  "lista": [
-  "Página Rendimiento en Ajustes: FPS, RAM y batería juntos, con las cifras de ahora mismo",
-  "DNS seguro con un clic, explicado fácil, en Privacidad & Seguridad"
+  "Calidad alta en YouTube, sin tocar nada: la de tu pantalla, 1080p, 4K o la más alta",
+  "Brillo, contraste y color para los videos, con estilos Vivo, Cine y Noche",
+  "HDR automático: te dice si tu PC puede usarlo y qué falta"
  ],
- "tamano": 101483510,
- "sha256": "e27c9e6b57a7f4788de071fb94147856d36a67657430cc7f99692e031440f672"
+ "tamano": 101469530,
+ "sha256": "473341e9b65dbfaa5166818ecc4f6f131533b3326a4ce51f728ea9b8380cd114"
 }
