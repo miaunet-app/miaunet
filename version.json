@@ -1,10 +1,10 @@
 {
- "version": "3.7",
- "novedades": "Ajustes en grupos y más anchos.",
+ "version": "3.8",
+ "novedades": "Ajustes con Resumen e interruptores a la derecha.",
  "lista": [
-  "Ajustes con otro orden: lo de MiauNet arriba y todo en grupos",
-  "Páginas de Ajustes más anchas y un índice para saltar entre tarjetas"
+  "Ajustes se abre en un Resumen nuevo: cómo está MiauNet, una revisión rápida e interruptores a mano",
+  "Las tarjetas de Ajustes ahora tienen cada interruptor a la derecha, con su línea"
  ],
- "tamano": 101478470,
- "sha256": "4fc05c7adfb761f2f062583113a28b423f0570a0b27348523a87b64429c63edb"
+ "tamano": 101488786,
+ "sha256": "a67e3505c200be74ad44e0a4b9e4fc7d08410fdc949a20bb1db0c218da32e35d"
 }

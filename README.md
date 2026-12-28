@@ -8,6 +8,7 @@ Navegador para Windows 10 y 11 (64 bits), en español, con bloqueador de anuncio
 - No está firmado: Windows puede mostrar «Windows protegió su PC». Pulsa **Más información** → **Ejecutar de todas formas**.
 - Bloquea anuncios con [uBlock Origin](https://github.com/gorhill/uBlock), que se descarga de la página de su autor.
 - Página Rendimiento: más FPS, Modo Juego y ahorro de RAM y batería.
+- Resumen al abrir Ajustes, con revisión rápida e interruptores.
 - Ajustes en grupos, con lo de MiauNet arriba.
 - MiauNet Phoenix: un modo que gasta la menor RAM posible.
 - Limpia sola la memoria que sobra y deja más RAM a tus juegos.
@@ -18,4 +19,4 @@ Navegador para Windows 10 y 11 (64 bits), en español, con bloqueador de anuncio
 - DNS seguro con un clic.
 - MiauNet Labs: sonido (bass, ecualizador, audio espacial), colores Liquid Glass y más.
 - Sin cuenta, sin sincronización y sin funciones de IA.
-- SHA-256: `4fc05c7adfb761f2f062583113a28b423f0570a0b27348523a87b64429c63edb`
+- SHA-256: `a67e3505c200be74ad44e0a4b9e4fc7d08410fdc949a20bb1db0c218da32e35d`
