@@ -1,9 +1,9 @@
 {
- "version": "3.5",
- "novedades": "Phoenix gasta todavía menos RAM.",
+ "version": "3.6",
+ "novedades": "Phoenix gasta menos con videos y webs pesadas.",
  "lista": [
-  "Phoenix gasta todavía menos: con él, la pestaña nueva es una página propia y ligera"
+  "Phoenix gasta menos con videos y con webs pesadas"
  ],
- "tamano": 101495610,
- "sha256": "d8328405289c40c6a864c8f142b31e8eacb1150b070cff3b9a24b963b840f3d5"
+ "tamano": 101502776,
+ "sha256": "c14e47c48420889e097dc31b4edceaeacd8eb6bb0c14d309ec9c3e22d2fc1297"
 }
