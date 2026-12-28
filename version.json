@@ -1,11 +1,10 @@
 {
- "version": "2.7",
- "novedades": "Desde ahora se actualiza solo al cerrarlo.",
+ "version": "2.8",
+ "novedades": "Las actualizaciones están en Acerca de MiauNet.",
  "lista": [
-  "Se actualiza solo: lo nuevo se instala cuando cierras MiauNet",
-  "No hace falta ninguna cuenta para actualizar",
-  "Actualización más segura: si se corta a medias, la versión de antes sigue funcionando"
+  "Las actualizaciones están en Acerca de MiauNet",
+  "El botón «Buscar actualizaciones» funciona, en Ajustes y en la ventana Acerca de"
  ],
- "tamano": 101452186,
- "sha256": "2b1a7f706cde693fa89df6c5c821bfd9b7d165e6da0a93e49520fecafa29a126"
+ "tamano": 101468730,
+ "sha256": "494c39ab5a6956b6fe4589279990d77fb327d60a08ba646270a99f6834adf7aa"
 }
