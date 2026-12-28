@@ -1,11 +1,9 @@
 {
- "version": "3.3",
- "novedades": "Gasta menos RAM.",
+ "version": "3.4",
+ "novedades": "MiauNet Phoenix: gasta la menor RAM posible.",
  "lista": [
-  "Gasta menos RAM: recoge sola la memoria que sobra, en todos sus procesos",
-  "Cuando juegas o usas otro programa con la RAM alta, MiauNet le deja la que no necesita",
-  "El botón Liberar RAM limpia mucho más que antes"
+  "MiauNet Phoenix: un modo que gasta la menor RAM posible, con menos procesos abiertos"
  ],
- "tamano": 101472319,
- "sha256": "fb53ed0b6f4fbe82c828db63a118c8bbb6fb8a9b44ff0d84be157ef1356affb9"
+ "tamano": 101479207,
+ "sha256": "32a470d84b5e1b240735384137c6a271c0593ab7c20d4dddbf379ec3bd83aed2"
 }
