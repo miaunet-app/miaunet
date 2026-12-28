@@ -1,10 +1,10 @@
 {
- "version": "2.8",
- "novedades": "Las actualizaciones están en Acerca de MiauNet.",
+ "version": "2.9",
+ "novedades": "Página Rendimiento y DNS seguro con un clic.",
  "lista": [
-  "Las actualizaciones están en Acerca de MiauNet",
-  "El botón «Buscar actualizaciones» funciona, en Ajustes y en la ventana Acerca de"
+  "Página Rendimiento en Ajustes: FPS, RAM y batería juntos, con las cifras de ahora mismo",
+  "DNS seguro con un clic, explicado fácil, en Privacidad & Seguridad"
  ],
- "tamano": 101468730,
- "sha256": "494c39ab5a6956b6fe4589279990d77fb327d60a08ba646270a99f6834adf7aa"
+ "tamano": 101483510,
+ "sha256": "e27c9e6b57a7f4788de071fb94147856d36a67657430cc7f99692e031440f672"
 }
