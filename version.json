@@ -1,10 +1,10 @@
 {
- "version": "4.0",
- "novedades": "Privacidad: permisos y borrar al cerrar.",
+ "version": "4.1",
+ "novedades": "Arreglo de los botones de la ventana.",
  "lista": [
-  "Privacidad en MiauNet Labs: borrar todo al cerrar, no pedir notificaciones ni ubicación, y ver qué sitios tienen permisos",
-  "El Resumen avisa cuántos sitios tienen permisos y los lleva a la lista"
+  "Arreglo: los botones de la ventana (minimizar, maximizar y cerrar) salían como cuadritos con números",
+  "Ahora esos iconos se dibujan solos y no cambian con la Letra de MiauNet"
  ],
- "tamano": 101487606,
- "sha256": "08ea22447ddb1d0c1332392103792980e530ee5156b67d4a0ecf656df8d40192"
+ "tamano": 101483073,
+ "sha256": "0d8345b4d2b3d309b2a5e7c8d29db59799aa2a2c01ec7f3ebf545dede706f05e"
 }
