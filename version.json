@@ -1,11 +1,12 @@
 {
- "version": "3.0",
- "novedades": "YouTube en alta calidad, y brillo y color para los videos.",
+ "version": "3.1",
+ "novedades": "Panel Gamer, límite de internet y sonidos al escribir.",
  "lista": [
-  "Calidad alta en YouTube, sin tocar nada: la de tu pantalla, 1080p, 4K o la más alta",
-  "Brillo, contraste y color para los videos, con estilos Vivo, Cine y Noche",
-  "HDR automático: te dice si tu PC puede usarlo y qué falta"
+  "Panel Gamer: FPS, procesador, RAM, internet y ping a un lado de la ventana",
+  "Límite de internet, para que las descargas y los videos no te suban el ping",
+  "Sonidos al escribir y al hacer clic: mecánico, máquina de escribir, burbujas y gato",
+  "El gato te saluda al abrir MiauNet"
  ],
- "tamano": 101469530,
- "sha256": "473341e9b65dbfaa5166818ecc4f6f131533b3326a4ce51f728ea9b8380cd114"
+ "tamano": 101467444,
+ "sha256": "209d925af366d60c2d508dd6c27d8981c69b73bd39fbfdd1de462a8641a2f446"
 }
