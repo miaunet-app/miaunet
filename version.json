@@ -1,9 +1,9 @@
 {
- "version": "3.4",
- "novedades": "MiauNet Phoenix: gasta la menor RAM posible.",
+ "version": "3.5",
+ "novedades": "Phoenix gasta todavía menos RAM.",
  "lista": [
-  "MiauNet Phoenix: un modo que gasta la menor RAM posible, con menos procesos abiertos"
+  "Phoenix gasta todavía menos: con él, la pestaña nueva es una página propia y ligera"
  ],
- "tamano": 101479207,
- "sha256": "32a470d84b5e1b240735384137c6a271c0593ab7c20d4dddbf379ec3bd83aed2"
+ "tamano": 101495610,
+ "sha256": "d8328405289c40c6a864c8f142b31e8eacb1150b070cff3b9a24b963b840f3d5"
 }
