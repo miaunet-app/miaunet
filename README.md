@@ -8,6 +8,7 @@ Navegador para Windows 10 y 11 (64 bits), en español, con bloqueador de anuncio
 - No está firmado: Windows puede mostrar «Windows protegió su PC». Pulsa **Más información** → **Ejecutar de todas formas**.
 - Bloquea anuncios con [uBlock Origin](https://github.com/gorhill/uBlock), que se descarga de la página de su autor.
 - Página Rendimiento: más FPS, Modo Juego y ahorro de RAM y batería.
+- Limpia sola la memoria que sobra y deja más RAM a tus juegos.
 - Botón VPN: instala Proton VPN (hace falta una cuenta de Proton) y dice si está encendida.
 - Panel Gamer con FPS, procesador, RAM, internet y ping, y límite de internet para que no suba el ping.
 - Sonidos al escribir y al hacer clic.
@@ -15,6 +16,6 @@ Navegador para Windows 10 y 11 (64 bits), en español, con bloqueador de anuncio
 - DNS seguro con un clic.
 - MiauNet Labs: sonido (bass, ecualizador, audio espacial), colores Liquid Glass y más.
 - Sin cuenta, sin sincronización y sin funciones de IA.
-- SHA-256: `e9f21c7fe0bf20795e0a4c1a606d11992b96ed359e2ae2f680b688a0b8b4a162`
+- SHA-256: `fb53ed0b6f4fbe82c828db63a118c8bbb6fb8a9b44ff0d84be157ef1356affb9`
 
 Navegador no oficial basado en código abierto de Mozilla (Firefox 162.0.2, licencia [MPL 2.0](https://mozilla.org/MPL/2.0/)), sin relación con Mozilla ni respaldado por ella. Código original: [mozilla-release, revisión b9752a64d66f](https://hg.mozilla.org/releases/mozilla-release/rev/b9752a64d66f3a56ba7c6ae2811da23650f41a50). Los archivos modificados están, sin compilar, dentro de `omni.ja` y `browser/omni.ja`, que son archivos ZIP.

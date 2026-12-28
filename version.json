@@ -1,10 +1,11 @@
 {
- "version": "3.2",
- "novedades": "Botón VPN con Proton VPN.",
+ "version": "3.3",
+ "novedades": "Gasta menos RAM.",
  "lista": [
-  "Botón VPN: pone Proton VPN en MiauNet y te dice si está encendida de verdad",
-  "El ping se mide también con una VPN puesta, mientras esté apagada"
+  "Gasta menos RAM: recoge sola la memoria que sobra, en todos sus procesos",
+  "Cuando juegas o usas otro programa con la RAM alta, MiauNet le deja la que no necesita",
+  "El botón Liberar RAM limpia mucho más que antes"
  ],
- "tamano": 101492149,
- "sha256": "e9f21c7fe0bf20795e0a4c1a606d11992b96ed359e2ae2f680b688a0b8b4a162"
+ "tamano": 101472319,
+ "sha256": "fb53ed0b6f4fbe82c828db63a118c8bbb6fb8a9b44ff0d84be157ef1356affb9"
 }
