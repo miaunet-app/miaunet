@@ -1,12 +1,10 @@
 {
- "version": "3.1",
- "novedades": "Panel Gamer, límite de internet y sonidos al escribir.",
+ "version": "3.2",
+ "novedades": "Botón VPN con Proton VPN.",
  "lista": [
-  "Panel Gamer: FPS, procesador, RAM, internet y ping a un lado de la ventana",
-  "Límite de internet, para que las descargas y los videos no te suban el ping",
-  "Sonidos al escribir y al hacer clic: mecánico, máquina de escribir, burbujas y gato",
-  "El gato te saluda al abrir MiauNet"
+  "Botón VPN: pone Proton VPN en MiauNet y te dice si está encendida de verdad",
+  "El ping se mide también con una VPN puesta, mientras esté apagada"
  ],
- "tamano": 101467444,
- "sha256": "209d925af366d60c2d508dd6c27d8981c69b73bd39fbfdd1de462a8641a2f446"
+ "tamano": 101492149,
+ "sha256": "e9f21c7fe0bf20795e0a4c1a606d11992b96ed359e2ae2f680b688a0b8b4a162"
 }
