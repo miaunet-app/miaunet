@@ -18,4 +18,4 @@ Navegador para Windows 10 y 11 (64 bits), en español, con bloqueador de anuncio
 - DNS seguro con un clic.
 - MiauNet Labs: sonido (bass, ecualizador, audio espacial), colores Liquid Glass y más.
 - Sin cuenta, sin sincronización y sin funciones de IA.
-- SHA-256: `ab18e3b9e42428f63c6a756c3ed9e741c18e71a3f01d2695bfdff8ad4992a1b4`
+- SHA-256: `4fc05c7adfb761f2f062583113a28b423f0570a0b27348523a87b64429c63edb`
