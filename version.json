@@ -1,10 +1,11 @@
 {
- "version": "3.8",
- "novedades": "Ajustes con Resumen e interruptores a la derecha.",
+ "version": "3.9",
+ "novedades": "Bloqueador de anuncios propio de MiauNet.",
  "lista": [
-  "Ajustes se abre en un Resumen nuevo: cómo está MiauNet, una revisión rápida e interruptores a mano",
-  "Las tarjetas de Ajustes ahora tienen cada interruptor a la derecha, con su línea"
+  "Bloqueador de anuncios propio de MiauNet: funciona desde el primer día, sin bajar nada",
+  "Normal quita anuncios; Fuerte quita también rastreadores. Puedes dejar anuncios en los sitios que quieras apoyar",
+  "El botón del gato tiene «Dejar anuncios aquí» para el sitio que estás viendo"
  ],
- "tamano": 101488786,
- "sha256": "a67e3505c200be74ad44e0a4b9e4fc7d08410fdc949a20bb1db0c218da32e35d"
+ "tamano": 101512235,
+ "sha256": "e2228b77fde30a90ceb580cd7cc0d5c3b2d95e9154119c3ffb6e247772cc446d"
 }
