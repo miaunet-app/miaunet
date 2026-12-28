@@ -1,11 +1,10 @@
 {
- "version": "3.9",
- "novedades": "Bloqueador de anuncios propio de MiauNet.",
+ "version": "4.0",
+ "novedades": "Privacidad: permisos y borrar al cerrar.",
  "lista": [
-  "Bloqueador de anuncios propio de MiauNet: funciona desde el primer día, sin bajar nada",
-  "Normal quita anuncios; Fuerte quita también rastreadores. Puedes dejar anuncios en los sitios que quieras apoyar",
-  "El botón del gato tiene «Dejar anuncios aquí» para el sitio que estás viendo"
+  "Privacidad en MiauNet Labs: borrar todo al cerrar, no pedir notificaciones ni ubicación, y ver qué sitios tienen permisos",
+  "El Resumen avisa cuántos sitios tienen permisos y los lleva a la lista"
  ],
- "tamano": 101512235,
- "sha256": "e2228b77fde30a90ceb580cd7cc0d5c3b2d95e9154119c3ffb6e247772cc446d"
+ "tamano": 101487606,
+ "sha256": "08ea22447ddb1d0c1332392103792980e530ee5156b67d4a0ecf656df8d40192"
 }
